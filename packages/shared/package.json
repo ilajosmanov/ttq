@@ -1,0 +1,15 @@
+{
+  "name": "@tq/shared",
+  "private": true,
+  "type": "module",
+  "exports": {
+    "./payloads": "./src/payloads.ts",
+    "./api": "./src/api.ts"
+  },
+  "scripts": {
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "zod": "4.6.7"
+  }
+}

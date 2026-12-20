@@ -1,0 +1,20 @@
+{
+  "name": "@tq/harness",
+  "private": true,
+  "type": "module",
+  "exports": {
+    "./worker": "./src/worker.ts",
+    "./client": "./src/client.ts",
+    "./errors": "./src/errors.ts"
+  },
+  "scripts": {
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@tq/shared": "workspace:*",
+    "ky": "2.3.0"
+  },
+  "devDependencies": {
+    "@types/node": "24.19.5"
+  }
+}

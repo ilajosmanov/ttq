@@ -1,0 +1,35 @@
+packages:
+  - apps/*
+  - packages/*
+
+overrides:
+  vite@*: npm:@voidzero-dev/vite-plus-core@8.4.4001
+  vitest@*: 5.1.2
+
+allowBuilds:
+  cpu-features: false
+  esbuild: true
+  protobufjs: false
+  ssh2: false
+
+minimumReleaseAgeExclude:
+  - '@tanstack/query-core@5.108.9'
+  - '@tanstack/react-query@5.108.9'
+  - globster@1.0.2
+  - knip@6.57.0
+
+packageExtensions:
+  eslint-plugin-no-comments:
+    peerDependenciesMeta:
+      eslint:
+        optional: true
+
+permissions:
+  '@tanstack/react-router':
+    skills: true
+  '@tanstack/react-start':
+    skills: true
+  ai:
+    skills: true
+  drizzle-kit:
+    skills: true

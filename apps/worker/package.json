@@ -1,0 +1,29 @@
+{
+  "name": "@tq/worker",
+  "private": true,
+  "type": "module",
+  "exports": {
+    "./handlers/llm": "./src/handlers/llm/handler.ts",
+    "./handlers/llm/provider": "./src/handlers/llm/provider.ts",
+    "./handlers/js": "./src/handlers/js.ts",
+    "./handlers/http": "./src/handlers/http.ts",
+    "./handlers/llm/fake-provider": "./src/handlers/llm/fake-provider.ts",
+    "./handlers/llm/ai-sdk-provider": "./src/handlers/llm/ai-sdk-provider.ts"
+  },
+  "scripts": {
+    "dev": "vpx --watch src/main.ts",
+    "start": "vpx src/main.ts",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@ai-sdk/anthropic": "4.0.125",
+    "@tq/harness": "workspace:*",
+    "@tq/shared": "workspace:*",
+    "ai": "7.1.15",
+    "pino": "10.4.0",
+    "zod": "4.6.7"
+  },
+  "devDependencies": {
+    "@types/node": "24.19.5"
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "name": "task-queue",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "prepare": "vp config --no-agent",
+    "dev": "docker compose up -d --wait db && vp run db:migrate && vp run --filter './apps/*' --parallel dev",
+    "db:up": "docker compose up -d --wait db",
+    "db:down": "docker compose down",
+    "db:generate": "vp run @tq/api#db:generate",
+    "db:migrate": "vp run @tq/api#db:migrate",
+    "db:studio": "vp run @tq/api#db:studio",
+    "test": "vp test run",
+    "typecheck": "tsc --noEmit -p test"
+  },
+  "devDependencies": {
+    "@testcontainers/postgresql": "12.2.3",
+    "@tq/api": "workspace:*",
+    "@tq/harness": "workspace:*",
+    "@tq/shared": "workspace:*",
+    "@tq/worker": "workspace:*",
+    "@types/node": "24.19.5",
+    "@types/pg": "8.23.1",
+    "ai": "7.1.15",
+    "eslint-plugin-no-comments": "1.2.1",
+    "knip": "6.57.0",
+    "ky": "2.3.0",
+    "pg": "8.23.1",
+    "typescript": "7.1.2",
+    "vite-plus": "1.11.1"
+  },
+  "engines": {
+    "node": "^22.22.1 || ^24.11.0 || >=26.0.0"
+  },
+  "packageManager": "pnpm@12.16.1"
+}

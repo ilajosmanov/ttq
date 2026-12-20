@@ -1,0 +1,9 @@
+node_modules/
+dist/
+coverage/
+*.tsbuildinfo
+.env
+.DS_Store
+.vite-hooks/_/
+docs/*.pdf
+.claude/settings.local.json
